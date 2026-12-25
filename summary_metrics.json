@@ -1,0 +1,296 @@
+{
+  "best_ridge_alpha": 200.0,
+  "best_rf_params": {
+    "n_estimators": 400,
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.6
+  },
+  "best_gbr_params": {
+    "loss": "huber",
+    "n_estimators": 150,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "min_samples_leaf": 12,
+    "subsample": 0.85,
+    "random_state": 42,
+    "alpha": 0.85
+  },
+  "models": {
+    "M0_Baseline": {
+      "name": "Baseline (Naive Persistence)",
+      "stage": "Baseline",
+      "features": 1,
+      "fit_ms": 0.1,
+      "val": {
+        "MAE": 6.6185,
+        "RMSE": 8.4581,
+        "R2": -0.4019
+      },
+      "test": {
+        "MAE": 4.491,
+        "RMSE": 6.4208,
+        "R2": 0.1932
+      }
+    },
+    "M2_LR1": {
+      "name": "Linear Regression (1 Fitur Lag-1)",
+      "stage": "M2 Initial",
+      "features": 1,
+      "fit_ms": 6.3,
+      "val": {
+        "MAE": 5.6924,
+        "RMSE": 7.331,
+        "R2": -0.0532
+      },
+      "test": {
+        "MAE": 4.4931,
+        "RMSE": 5.8326,
+        "R2": 0.3342
+      }
+    },
+    "M3_ExpA": {
+      "name": "Linear Regression (7 Original Sensor)",
+      "stage": "M3 Exp-A",
+      "features": 7,
+      "fit_ms": 6.1,
+      "val": {
+        "MAE": 4.9416,
+        "RMSE": 6.5027,
+        "R2": 0.1714
+      },
+      "test": {
+        "MAE": 4.2248,
+        "RMSE": 5.5265,
+        "R2": 0.4023
+      }
+    },
+    "M3_ExpB": {
+      "name": "Linear Regression (23 Engineered Unselected)",
+      "stage": "M3 Exp-B",
+      "features": 23,
+      "fit_ms": 6.7,
+      "val": {
+        "MAE": 4.5945,
+        "RMSE": 6.3234,
+        "R2": 0.2165
+      },
+      "test": {
+        "MAE": 4.2156,
+        "RMSE": 5.6008,
+        "R2": 0.3861
+      }
+    },
+    "M3_ExpD": {
+      "name": "Linear Regression (4 Engineered+Selected)",
+      "stage": "M3 Best",
+      "features": 4,
+      "fit_ms": 5.6,
+      "val": {
+        "MAE": 4.8464,
+        "RMSE": 6.3818,
+        "R2": 0.2019
+      },
+      "test": {
+        "MAE": 3.9891,
+        "RMSE": 5.2703,
+        "R2": 0.4564
+      }
+    },
+    "M4_Ridge_Tuned": {
+      "name": "Ridge Regression Tuned (alpha=200.0)",
+      "stage": "M4/M5 Linear Tuned",
+      "features": 18,
+      "fit_ms": 6.0,
+      "val": {
+        "MAE": 4.6943,
+        "RMSE": 6.4053,
+        "R2": 0.196
+      },
+      "test": {
+        "MAE": 3.9619,
+        "RMSE": 5.2406,
+        "R2": 0.4625
+      }
+    },
+    "M4_RF_Default": {
+      "name": "Random Forest (Default Untuned)",
+      "stage": "M4 Default RF",
+      "features": 18,
+      "fit_ms": 585.4,
+      "val": {
+        "MAE": 4.9411,
+        "RMSE": 6.2096,
+        "R2": 0.2444
+      },
+      "test": {
+        "MAE": 3.962,
+        "RMSE": 5.3094,
+        "R2": 0.4483
+      }
+    },
+    "M5_RF_Tuned": {
+      "name": "Random Forest Regression (Tuned)",
+      "stage": "M5 Tuned RF",
+      "features": 18,
+      "fit_ms": 1062.9,
+      "val": {
+        "MAE": 4.634,
+        "RMSE": 6.0321,
+        "R2": 0.287
+      },
+      "test": {
+        "MAE": 3.8164,
+        "RMSE": 5.1146,
+        "R2": 0.4881
+      }
+    },
+    "M4_GBR_Default": {
+      "name": "Gradient Boosting (Default Untuned)",
+      "stage": "M4 Default GBR",
+      "features": 18,
+      "fit_ms": 424.8,
+      "val": {
+        "MAE": 4.5653,
+        "RMSE": 6.0947,
+        "R2": 0.2721
+      },
+      "test": {
+        "MAE": 3.8604,
+        "RMSE": 5.1564,
+        "R2": 0.4797
+      }
+    },
+    "M5_GBR_Tuned": {
+      "name": "Gradient Boosting Huber (Tuned - Final)",
+      "stage": "M5 Final Selected",
+      "features": 18,
+      "fit_ms": 1106.9,
+      "val": {
+        "MAE": 4.3372,
+        "RMSE": 5.7531,
+        "R2": 0.3514
+      },
+      "test": {
+        "MAE": 3.771,
+        "RMSE": 5.0849,
+        "R2": 0.494
+      }
+    }
+  },
+  "mdi_top10": {
+    "Prev_Unmetered_kWh": 45.23,
+    "Thermal_Base_kWh": 10.44,
+    "DOY_cos": 10.09,
+    "EWMA_7d_kWh": 6.37,
+    "Lag_7_kWh": 4.65,
+    "Rolling_Mean_7d": 3.55,
+    "Rolling_Median_7d": 3.11,
+    "Lag_2_kWh": 2.7,
+    "Weekend_x_MonthCos": 2.32,
+    "DOW_sin": 2.3
+  },
+  "perm_top10": {
+    "Prev_Unmetered_kWh": 0.8133,
+    "Thermal_Base_kWh": 0.3218,
+    "DOY_cos": 0.2092,
+    "Prev_Sub1_Log": 0.0918,
+    "Lag_2_kWh": 0.0695,
+    "Rolling_Std_7d": 0.0524,
+    "DOW_sin": 0.0511,
+    "EWMA_7d_kWh": 0.035,
+    "Is_Weekend": 0.0207,
+    "Prev_Sub2_Log": 0.0203
+  },
+  "residual_stats_test": {
+    "mean": 0.2986,
+    "std": 5.0761,
+    "median_abs": 2.8298,
+    "within_5kwh_pct": 72.64,
+    "within_8kwh_pct": 92.92
+  },
+  "monthly_mae": {
+    "2010-04": {
+      "Abs_Error_M2": 2.8913,
+      "Abs_Error_M3": 3.4355,
+      "Abs_Error": 3.1139
+    },
+    "2010-05": {
+      "Abs_Error_M2": 4.1503,
+      "Abs_Error_M3": 3.6148,
+      "Abs_Error": 3.38
+    },
+    "2010-06": {
+      "Abs_Error_M2": 3.7786,
+      "Abs_Error_M3": 3.7063,
+      "Abs_Error": 3.6036
+    },
+    "2010-07": {
+      "Abs_Error_M2": 4.244,
+      "Abs_Error_M3": 3.2756,
+      "Abs_Error": 3.0946
+    },
+    "2010-08": {
+      "Abs_Error_M2": 5.7879,
+      "Abs_Error_M3": 4.3118,
+      "Abs_Error": 3.1018
+    },
+    "2010-09": {
+      "Abs_Error_M2": 3.8032,
+      "Abs_Error_M3": 3.0446,
+      "Abs_Error": 3.1302
+    },
+    "2010-10": {
+      "Abs_Error_M2": 5.8293,
+      "Abs_Error_M3": 6.0544,
+      "Abs_Error": 5.4679
+    },
+    "2010-11": {
+      "Abs_Error_M2": 4.8356,
+      "Abs_Error_M3": 4.0828,
+      "Abs_Error": 4.8688
+    }
+  },
+  "worst_5_days": {
+    "2010-10-18": {
+      "Energy_kWh": 45.231,
+      "Pred_Final": 23.738,
+      "Residual": 21.493,
+      "Abs_Error": 21.493,
+      "Previous_Day_kWh": 17.456,
+      "EWMA_7d_kWh": 24.243
+    },
+    "2010-11-21": {
+      "Energy_kWh": 15.015,
+      "Pred_Final": 36.378,
+      "Residual": -21.363,
+      "Abs_Error": 21.363,
+      "Previous_Day_kWh": 36.617,
+      "EWMA_7d_kWh": 30.123
+    },
+    "2010-11-04": {
+      "Energy_kWh": 42.586,
+      "Pred_Final": 25.12,
+      "Residual": 17.466,
+      "Abs_Error": 17.466,
+      "Previous_Day_kWh": 21.555,
+      "EWMA_7d_kWh": 23.372
+    },
+    "2010-08-27": {
+      "Energy_kWh": 33.844,
+      "Pred_Final": 17.312,
+      "Residual": 16.532,
+      "Abs_Error": 16.532,
+      "Previous_Day_kWh": 12.621,
+      "EWMA_7d_kWh": 13.071
+    },
+    "2010-05-02": {
+      "Energy_kWh": 36.465,
+      "Pred_Final": 22.587,
+      "Residual": 13.878,
+      "Abs_Error": 13.878,
+      "Previous_Day_kWh": 22.003,
+      "EWMA_7d_kWh": 20.304
+    }
+  }
+}

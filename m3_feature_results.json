@@ -1,0 +1,66 @@
+{
+  "M2_LR1": {
+    "name": "Linear Regression (1 Fitur Lag-1)",
+    "stage": "M2 Initial",
+    "features": 1,
+    "fit_ms": 6.3,
+    "val": {
+      "MAE": 5.6924,
+      "RMSE": 7.331,
+      "R2": -0.0532
+    },
+    "test": {
+      "MAE": 4.4931,
+      "RMSE": 5.8326,
+      "R2": 0.3342
+    }
+  },
+  "M3_ExpA": {
+    "name": "Linear Regression (7 Original Sensor)",
+    "stage": "M3 Exp-A",
+    "features": 7,
+    "fit_ms": 6.1,
+    "val": {
+      "MAE": 4.9416,
+      "RMSE": 6.5027,
+      "R2": 0.1714
+    },
+    "test": {
+      "MAE": 4.2248,
+      "RMSE": 5.5265,
+      "R2": 0.4023
+    }
+  },
+  "M3_ExpB": {
+    "name": "Linear Regression (23 Engineered Unselected)",
+    "stage": "M3 Exp-B",
+    "features": 23,
+    "fit_ms": 6.7,
+    "val": {
+      "MAE": 4.5945,
+      "RMSE": 6.3234,
+      "R2": 0.2165
+    },
+    "test": {
+      "MAE": 4.2156,
+      "RMSE": 5.6008,
+      "R2": 0.3861
+    }
+  },
+  "M3_ExpD": {
+    "name": "Linear Regression (4 Engineered+Selected)",
+    "stage": "M3 Best",
+    "features": 4,
+    "fit_ms": 5.6,
+    "val": {
+      "MAE": 4.8464,
+      "RMSE": 6.3818,
+      "R2": 0.2019
+    },
+    "test": {
+      "MAE": 3.9891,
+      "RMSE": 5.2703,
+      "R2": 0.4564
+    }
+  }
+}

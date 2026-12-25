@@ -1,0 +1,93 @@
+{
+  "residual_stats_test": {
+    "mean": 0.2986,
+    "std": 5.0761,
+    "median_abs": 2.8298,
+    "within_5kwh_pct": 72.64,
+    "within_8kwh_pct": 92.92
+  },
+  "monthly_mae": {
+    "2010-04": {
+      "Abs_Error_M2": 2.8913,
+      "Abs_Error_M3": 3.4355,
+      "Abs_Error": 3.1139
+    },
+    "2010-05": {
+      "Abs_Error_M2": 4.1503,
+      "Abs_Error_M3": 3.6148,
+      "Abs_Error": 3.38
+    },
+    "2010-06": {
+      "Abs_Error_M2": 3.7786,
+      "Abs_Error_M3": 3.7063,
+      "Abs_Error": 3.6036
+    },
+    "2010-07": {
+      "Abs_Error_M2": 4.244,
+      "Abs_Error_M3": 3.2756,
+      "Abs_Error": 3.0946
+    },
+    "2010-08": {
+      "Abs_Error_M2": 5.7879,
+      "Abs_Error_M3": 4.3118,
+      "Abs_Error": 3.1018
+    },
+    "2010-09": {
+      "Abs_Error_M2": 3.8032,
+      "Abs_Error_M3": 3.0446,
+      "Abs_Error": 3.1302
+    },
+    "2010-10": {
+      "Abs_Error_M2": 5.8293,
+      "Abs_Error_M3": 6.0544,
+      "Abs_Error": 5.4679
+    },
+    "2010-11": {
+      "Abs_Error_M2": 4.8356,
+      "Abs_Error_M3": 4.0828,
+      "Abs_Error": 4.8688
+    }
+  },
+  "worst_5_days": {
+    "2010-10-18": {
+      "Energy_kWh": 45.231,
+      "Pred_Final": 23.738,
+      "Residual": 21.493,
+      "Abs_Error": 21.493,
+      "Previous_Day_kWh": 17.456,
+      "EWMA_7d_kWh": 24.243
+    },
+    "2010-11-21": {
+      "Energy_kWh": 15.015,
+      "Pred_Final": 36.378,
+      "Residual": -21.363,
+      "Abs_Error": 21.363,
+      "Previous_Day_kWh": 36.617,
+      "EWMA_7d_kWh": 30.123
+    },
+    "2010-11-04": {
+      "Energy_kWh": 42.586,
+      "Pred_Final": 25.12,
+      "Residual": 17.466,
+      "Abs_Error": 17.466,
+      "Previous_Day_kWh": 21.555,
+      "EWMA_7d_kWh": 23.372
+    },
+    "2010-08-27": {
+      "Energy_kWh": 33.844,
+      "Pred_Final": 17.312,
+      "Residual": 16.532,
+      "Abs_Error": 16.532,
+      "Previous_Day_kWh": 12.621,
+      "EWMA_7d_kWh": 13.071
+    },
+    "2010-05-02": {
+      "Energy_kWh": 36.465,
+      "Pred_Final": 22.587,
+      "Residual": 13.878,
+      "Abs_Error": 13.878,
+      "Previous_Day_kWh": 22.003,
+      "EWMA_7d_kWh": 20.304
+    }
+  }
+}

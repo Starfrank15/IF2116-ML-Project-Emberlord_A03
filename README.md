@@ -1,2 +1,4 @@
-# IF2116-ML-Project-Emberlord_A03
-Tugas UAS machine Learning
+# Data Directory
+- `raw/`: Tempat unduhan otomatis `household_power_consumption.txt` dari repositori resmi UCI (diabaikan oleh `.gitignore` karena berukuran ~127 MB).
+- `processed/`: Berkas fitur harian teragregasi yang siap dimodelkan.
+- `external/`: Cadangan data eksternal opsional.

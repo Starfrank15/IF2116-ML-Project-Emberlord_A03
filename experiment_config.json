@@ -1,0 +1,48 @@
+{
+  "project_id": "IF2116-ML-Project-Emberlord",
+  "team_name": "Emberlord",
+  "class": "IF-A Pagi",
+  "final_model_class": "GradientBoostingRegressor",
+  "random_state": 42,
+  "hyperparameters": {
+    "loss": "huber",
+    "n_estimators": 150,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "min_samples_leaf": 12,
+    "subsample": 0.85,
+    "random_state": 42,
+    "alpha": 0.85
+  },
+  "num_features": 18,
+  "features": [
+    "Prev_Sub3_kWh",
+    "Prev_Unmetered_kWh",
+    "Thermal_Base_kWh",
+    "Prev_Sub1_Log",
+    "Prev_Sub2_Log",
+    "Lag_2_kWh",
+    "Lag_7_kWh",
+    "Rolling_Mean_7d",
+    "EWMA_7d_kWh",
+    "Rolling_Median_7d",
+    "Rolling_Std_7d",
+    "Is_Weekend",
+    "DOW_sin",
+    "DOW_cos",
+    "Month_sin",
+    "Month_cos",
+    "DOY_cos",
+    "Weekend_x_MonthCos"
+  ],
+  "split_sizes": {
+    "train": 986,
+    "validation": 212,
+    "testing": 212
+  },
+  "final_test_metrics": {
+    "MAE": 3.771,
+    "RMSE": 5.0849,
+    "R2": 0.494
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "M3_ExpD": {
+    "name": "Linear Regression (4 Engineered+Selected)",
+    "stage": "M3 Best",
+    "features": 4,
+    "fit_ms": 5.6,
+    "val": {
+      "MAE": 4.8464,
+      "RMSE": 6.3818,
+      "R2": 0.2019
+    },
+    "test": {
+      "MAE": 3.9891,
+      "RMSE": 5.2703,
+      "R2": 0.4564
+    }
+  },
+  "M4_Ridge_Tuned": {
+    "name": "Ridge Regression Tuned (alpha=200.0)",
+    "stage": "M4/M5 Linear Tuned",
+    "features": 18,
+    "fit_ms": 6.0,
+    "val": {
+      "MAE": 4.6943,
+      "RMSE": 6.4053,
+      "R2": 0.196
+    },
+    "test": {
+      "MAE": 3.9619,
+      "RMSE": 5.2406,
+      "R2": 0.4625
+    }
+  },
+  "M4_RF_Default": {
+    "name": "Random Forest (Default Untuned)",
+    "stage": "M4 Default RF",
+    "features": 18,
+    "fit_ms": 585.4,
+    "val": {
+      "MAE": 4.9411,
+      "RMSE": 6.2096,
+      "R2": 0.2444
+    },
+    "test": {
+      "MAE": 3.962,
+      "RMSE": 5.3094,
+      "R2": 0.4483
+    }
+  },
+  "M4_GBR_Default": {
+    "name": "Gradient Boosting (Default Untuned)",
+    "stage": "M4 Default GBR",
+    "features": 18,
+    "fit_ms": 424.8,
+    "val": {
+      "MAE": 4.5653,
+      "RMSE": 6.0947,
+      "R2": 0.2721
+    },
+    "test": {
+      "MAE": 3.8604,
+      "RMSE": 5.1564,
+      "R2": 0.4797
+    }
+  }
+}
